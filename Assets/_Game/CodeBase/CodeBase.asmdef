@@ -1,0 +1,19 @@
+{
+  "name": "CodeBase",
+  "rootNamespace": "",
+  "references": [
+    "UniTask",
+    "DOTween.Modules",
+    "UniTask.DOTween",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
